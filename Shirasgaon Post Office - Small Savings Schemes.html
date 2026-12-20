@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shirasgaon Post Office | Small Savings Schemes & BPM Portal</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Load Lucide Icons for crisp UI icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            postRed: {
+              DEFAULT: '#C0262D',
+              dark: '#991B1B',
+              deep: '#B71C1C',
+              light: '#FEF2F2'
+            },
+            postGold: {
+              DEFAULT: '#F5A623',
+              dark: '#D97706',
+              light: '#FFFBEB'
+            },
+            surface: '#F8F9FA'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Subtle custom scrollbar and smooth card transitions */
+    body {
+      background-color: #F8F9FA;
+      color: #1F2937;
+    }
+    .scheme-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .scheme-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px -8px rgba(192, 38, 45, 0.12);
+      border-color: #F5A623;
+    }
+    .hero-pattern {
+      background-color: #B71C1C;
+      background-image: radial-gradient(rgba(245, 166, 35, 0.16) 1px, transparent 1px), radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-postGold/30 selection:text-postRed-dark">
+
+  <!-- Top Official Accent Strip -->
+  <div class="bg-postGold text-gray-900 text-xs sm:text-sm font-semibold py-1.5 px-4 text-center">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <span class="inline-flex items-center gap-1.5">
+        <i data-lucide="shield-check" class="w-4 h-4 text-postRed-dark"></i>
+        100% Government of India Backed Small Savings Schemes
+      </span>
+      <span class="hidden sm:inline text-gray-900/40">|</span>
+      <span>Interest Rates Updated: <strong>Oct–Dec 2026</strong></span>
+    </div>
+  </div>
+
+  <!-- 1. Header / Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Emblem & Title -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-postRed flex items-center justify-center text-white shadow-md group-hover:bg-postRed-dark transition">
+            <!-- Custom Post Horn / Emblem SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 sm:w-7 sm:h-7 text-postGold">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="font-display font-extrabold text-base sm:text-xl text-postRed-deep leading-tight tracking-tight">
+              Shirasgaon Post Office
+            </h1>
+            <p class="text-[11px] sm:text-xs font-medium text-gray-600 uppercase tracking-wider">
+              Department of Posts, India
+            </p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+          <a href="#insurance" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-postRed bg-postRed-light hover:bg-postRed hover:text-white transition">PLI / RPLI</a>
+          <a href="#schemes" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-postRed hover:bg-postRed-light transition">Schemes</a>
+          <a href="#compare" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-postRed hover:bg-postRed-light transition">Compare</a>
+          <a href="#calculator" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-postRed hover:bg-postRed-light transition">Calculator</a>
+          <a href="#documents" class="px-3.5 py-2 rounded-lg text-sm font-semibold text-gray-700 hover:text-postRed hover:bg-postRed-light transition">KYC Docs</a>
+          <a href="#contact" class="ml-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-postRed text-white hover:bg-postRed-dark shadow-sm transition inline-flex items-center gap-1.5">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            Contact BPM
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg text-gray-700 hover:bg-gray-100 focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="#insurance" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-bold text-postRed bg-postRed-light">PLI & RPLI Insurance</a>
+      <a href="#schemes" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-gray-800 hover:bg-postRed-light hover:text-postRed">Savings Schemes</a>
+      <a href="#compare" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-gray-800 hover:bg-postRed-light hover:text-postRed">Compare Rates</a>
+      <a href="#calculator" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-gray-800 hover:bg-postRed-light hover:text-postRed">Returns Calculator</a>
+      <a href="#documents" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-gray-800 hover:bg-postRed-light hover:text-postRed">KYC Documents</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-bold bg-postRed text-white text-center mt-2">Contact BPM</a>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section class="hero-pattern text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur border border-postGold/60 text-postGold-light text-xs sm:text-sm font-semibold mb-5">
+            <span class="w-2 h-2 rounded-full bg-postGold animate-pulse"></span>
+            Updated Interest Rates: Oct–Dec 2026
+          </div>
+
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight mb-5">
+            Safe, Government-Backed Savings Right at <span class="text-postGold">Shirasgaon Post Office</span>
+          </h2>
+
+          <p class="text-white/90 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+            Explore, compare, and calculate returns on all India Post small savings schemes—including PPF, Sukanya Samriddhi, SCSS, MIS, TD, RD, NSC, and KVP—with trusted personal guidance from your Branch Postmaster (BPM).
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+            <a href="#compare" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-postGold text-gray-900 font-bold text-base shadow-lg hover:bg-amber-400 transition inline-flex items-center justify-center gap-2">
+              <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+              Compare Schemes
+            </a>
+            <a href="#contact" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold text-base backdrop-blur transition inline-flex items-center justify-center gap-2">
+              <i data-lucide="user-check" class="w-5 h-5"></i>
+              Contact BPM
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Quick Highlights Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-gray-800 rounded-2xl p-6 shadow-2xl border-t-4 border-postGold">
+            <div class="flex items-center justify-between border-b border-gray-100 pb-4 mb-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-postRed">Top Rates • Oct–Dec 2026</p>
+                <h3 class="font-display font-bold text-lg text-gray-900">Popular Schemes Snapshot</h3>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-postGold-light flex items-center justify-center text-postGold-dark">
+                <i data-lucide="trending-up" class="w-5 h-5"></i>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-center justify-between p-3 rounded-xl bg-surface">
+                <div>
+                  <p class="font-bold text-sm text-gray-900">Sukanya Samriddhi (SSA)</p>
+                  <p class="text-xs text-gray-500">For eligible girl child • Tax-free</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-postRed-light text-postRed font-extrabold text-sm">8.2% p.a.</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-xl bg-surface">
+                <div>
+                  <p class="font-bold text-sm text-gray-900">Senior Citizens (SCSS)</p>
+                  <p class="text-xs text-gray-500">5-Year • Quarterly Payout</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-postRed-light text-postRed font-extrabold text-sm">8.2% p.a.</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-xl bg-surface">
+                <div>
+                  <p class="font-bold text-sm text-gray-900">NSC (VIII Issue)</p>
+                  <p class="text-xs text-gray-500">5-Year • Sec 80C Tax Benefit</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-postRed-light text-postRed font-extrabold text-sm">7.7% p.a.</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-xl bg-surface">
+                <div>
+                  <p class="font-bold text-sm text-gray-900">Monthly Income (MIS)</p>
+                  <p class="text-xs text-gray-500">5-Year • Monthly Pension Income</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-postRed-light text-postRed font-extrabold text-sm">7.4% p.a.</span>
+              </div>
+            </div>
+
+            <a href="#calculator" class="mt-4 w-full py-2.5 rounded-xl bg-postRed-light text-postRed font-bold text-sm hover:bg-postRed hover:text-white transition flex items-center justify-center gap-1.5">
+              Calculate Your Exact Returns
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2.5. Featured PLI & RPLI Insurance Section (At the Top) -->
+  <section id="insurance" class="py-12 sm:py-16 bg-gradient-to-b from-postGold-light/60 to-surface border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-8">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-postRed text-white font-bold text-xs uppercase tracking-wider mb-3 shadow-sm">
+          <i data-lucide="shield" class="w-3.5 h-3.5 text-postGold"></i>
+          Government-Backed Life Insurance
+        </span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-gray-900">
+          Postal Life Insurance (PLI) & Rural PLI (RPLI)
+        </h2>
+        <p class="text-gray-600 text-sm sm:text-base mt-2">
+          India's oldest life insurer offering <strong>low premiums, high bonuses</strong>, tax benefits under Section 80C, and complete Government of India guarantee.
+        </p>
+      </div>
+
+      <!-- Key Insurance Highlights Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
+        <div class="bg-white rounded-xl p-4 border border-gray-200 flex items-center gap-3 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-postRed-light text-postRed flex items-center justify-center shrink-0">
+            <i data-lucide="badge-percent" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-bold text-sm text-gray-900">Low Premium</p>
+            <p class="text-xs text-gray-500">Affordable for all</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-gray-200 flex items-center gap-3 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-postGold-light text-postGold-dark flex items-center justify-center shrink-0">
+            <i data-lucide="award" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-bold text-sm text-gray-900">High Bonus</p>
+            <p class="text-xs text-gray-500">Attractive returns</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-gray-200 flex items-center gap-3 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-bold text-sm text-gray-900">Govt. Guarantee</p>
+            <p class="text-xs text-gray-500">100% sovereign safe</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-gray-200 flex items-center gap-3 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-bold text-sm text-gray-900">Sec 80C & Loan</p>
+            <p class="text-xs text-gray-500">Tax rebate & loan</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Toggle Tabs: RPLI vs PLI -->
+      <div class="flex justify-center mb-8">
+        <div class="inline-flex p-1.5 rounded-2xl bg-white border border-gray-200 shadow-sm">
+          <button type="button" data-ins-tab="rpli" class="ins-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-postRed text-white shadow transition">
+            RPLI (For Rural Residents)
+          </button>
+          <button type="button" data-ins-tab="pli" class="ins-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold text-gray-700 hover:text-postRed transition">
+            PLI (Govt & Professionals)
+          </button>
+        </div>
+      </div>
+
+      <!-- RPLI Panel -->
+      <div id="panel-rpli" class="ins-panel">
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-md mb-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-gray-100 pb-4 mb-5">
+            <div>
+              <h3 class="font-display font-extrabold text-xl text-postRed-deep">Rural Postal Life Insurance (RPLI)</h3>
+              <p class="text-sm text-gray-600 mt-0.5">Specially designed to provide life insurance cover to people living in rural areas like Shirasgaon.</p>
+            </div>
+            <span class="self-start md:self-center px-3 py-1 rounded-full bg-postGold-light text-postGold-dark text-xs font-bold border border-postGold/40">
+              Sum Assured: ₹10,000 to ₹10 Lakh
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">1. Gram Suraksha (Whole Life)</h4>
+              <p class="text-xs text-gray-600 mt-1">Sum assured + bonus paid at age 80 or to nominee upon death. Entry age: 19–55 yrs.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">2. Gram Suvidha (Convertible)</h4>
+              <p class="text-xs text-gray-600 mt-1">Whole life policy with an option to convert into an Endowment Assurance after 5 years.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">3. Gram Santosh (Endowment)</h4>
+              <p class="text-xs text-gray-600 mt-1">Most popular plan! Maturity at age 35, 40, 45, 50, 55, 58, or 60 with high bonus.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">4. Gram Sumangal (Money-Back)</h4>
+              <p class="text-xs text-gray-600 mt-1">Anticipated endowment for 15 or 20 yrs with periodic survival payouts + final bonus.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">5. Gram Priya (10-Year Rural PLI)</h4>
+              <p class="text-xs text-gray-600 mt-1">Short-term 10-year money-back policy: 20% paid after 4 yrs, 20% after 7 yrs, 60% + bonus at 10 yrs.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">6. Bal Jeevan Bima (Children)</h4>
+              <p class="text-xs text-gray-600 mt-1">Life cover for children aged 5–20 years (max 2 children per parent). No extra premium on parent's death.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLI Panel -->
+      <div id="panel-pli" class="ins-panel hidden">
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-md mb-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-gray-100 pb-4 mb-5">
+            <div>
+              <h3 class="font-display font-extrabold text-xl text-postRed-deep">Postal Life Insurance (PLI)</h3>
+              <p class="text-sm text-gray-600 mt-0.5">For Govt/Semi-Govt, PSU, Bank, Defense, Aided School employees, and eligible Graduates/Diploma professionals.</p>
+            </div>
+            <span class="self-start md:self-center px-3 py-1 rounded-full bg-postGold-light text-postGold-dark text-xs font-bold border border-postGold/40">
+              Sum Assured: ₹20,000 to ₹50 Lakh
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">1. Suraksha (Whole Life)</h4>
+              <p class="text-xs text-gray-600 mt-1">Sum assured + accrued bonus payable at age 80 or to legal heir. Highest bonus rate.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">2. Suvidha (Convertible Whole Life)</h4>
+              <p class="text-xs text-gray-600 mt-1">Flexible whole life cover convertible to Endowment Assurance after 5 years.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">3. Santosh (Endowment Assurance)</h4>
+              <p class="text-xs text-gray-600 mt-1">Savings + protection! Choose maturity age between 35, 40, 45, 50, 55, 58, or 60 years.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">4. Sumangal (Anticipated Endowment)</h4>
+              <p class="text-xs text-gray-600 mt-1">Money-back plan (15 or 20 years) providing regular lump-sum payouts before maturity.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">5. Yugal Suraksha (Joint Life)</h4>
+              <p class="text-xs text-gray-600 mt-1">Combined life cover for both husband and wife under a single affordable premium.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-surface border border-gray-200">
+              <h4 class="font-bold text-gray-900">6. Bal Jeevan Bima (Children)</h4>
+              <p class="text-xs text-gray-600 mt-1">Secure your children's future (ages 5–20 yrs) with cover up to ₹3 Lakh per child.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call to Action for PLI/RPLI -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="tel:+917219077357" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-postRed text-white font-bold text-sm hover:bg-postRed-dark shadow transition inline-flex items-center justify-center gap-2">
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          Call Pratik Patil for PLI / RPLI Quote
+        </a>
+        <a href="#contact" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-white border border-gray-300 text-gray-800 font-bold text-sm hover:border-postRed hover:text-postRed transition inline-flex items-center justify-center gap-2">
+          <i data-lucide="message-square" class="w-4 h-4"></i>
+          Request Insurance Callback
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Filterable Savings Schemes Showcase -->
+  <section id="schemes" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <span class="text-postRed font-bold text-xs sm:text-sm uppercase tracking-wider">Explore All Options</span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-gray-900 mt-1 mb-3">
+        India Post Small Savings Schemes
+      </h2>
+      <p class="text-gray-600 text-sm sm:text-base">
+        Choose the right sovereign-backed savings scheme for your family's goals. Filter by category below to quickly view matching accounts.
+      </p>
+    </div>
+
+    <!-- Category Filter Buttons -->
+    <div id="categoryFilters" class="flex flex-wrap items-center justify-center gap-2 mb-10">
+      <button data-filter="All" class="filter-btn active px-4 py-2 rounded-full text-sm font-semibold bg-postRed text-white shadow-sm transition">
+        All
+      </button>
+      <button data-filter="Tax-Saving" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-postRed hover:text-postRed transition">
+        Tax-Saving
+      </button>
+      <button data-filter="Senior Citizens" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-postRed hover:text-postRed transition">
+        Senior Citizens
+      </button>
+      <button data-filter="Women & Girls" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-postRed hover:text-postRed transition">
+        Women & Girls
+      </button>
+      <button data-filter="Monthly / Regular Income" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-postRed hover:text-postRed transition">
+        Monthly / Regular Income
+      </button>
+      <button data-filter="Fixed / Lump Sum" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-700 border border-gray-200 hover:border-postRed hover:text-postRed transition">
+        Fixed / Lump Sum
+      </button>
+    </div>
+
+    <!-- Schemes Grid (Populated dynamically via JS) -->
+    <div id="schemesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Cards injected by JavaScript -->
+    </div>
+  </section>
+
+  <!-- 4. Side-by-Side Comparison Table -->
+  <section id="compare" class="py-14 sm:py-20 bg-white border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-postRed font-bold text-xs sm:text-sm uppercase tracking-wider">Easy Comparison</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-gray-900 mt-1">
+            Side-by-Side Scheme Comparison
+          </h2>
+          <p class="text-gray-600 text-sm sm:text-base mt-1">
+            Compare interest rates, tenures, compounding rules, and tax benefits at a glance.
+          </p>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative w-full md:w-72">
+          <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input
+            type="text"
+            id="compareSearch"
+            placeholder="Search scheme (e.g., PPF, RD, 80C)..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-300 bg-surface text-sm focus:outline-none focus:ring-2 focus:ring-postRed focus:border-postRed transition"
+          />
+        </div>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+        <table class="w-full text-left border-collapse min-w-[760px]">
+          <thead>
+            <tr class="bg-postRed text-white text-xs sm:text-sm uppercase tracking-wider">
+              <th class="py-4 px-5 font-bold">Scheme Name</th>
+              <th class="py-4 px-4 font-bold">Interest Rate (Oct–Dec 2026)</th>
+              <th class="py-4 px-4 font-bold">Tenure</th>
+              <th class="py-4 px-4 font-bold">Payout / Compounding</th>
+              <th class="py-4 px-4 font-bold">Tax Benefit (80C)</th>
+              <th class="py-4 px-5 font-bold">Best For</th>
+            </tr>
+          </thead>
+          <tbody id="compareTableBody" class="divide-y divide-gray-200 text-sm bg-white">
+            <!-- Rows injected by JavaScript -->
+          </tbody>
+        </table>
+      </div>
+      <p id="noSearchResults" class="hidden text-center text-gray-500 py-8 text-sm font-medium">
+        No matching savings schemes found. Try clearing your search.
+      </p>
+    </div>
+  </section>
+
+  <!-- 5. Interactive Returns Calculator -->
+  <section id="calculator" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-postRed font-bold text-xs sm:text-sm uppercase tracking-wider">Plan Your Future</span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-gray-900 mt-1 mb-3">
+        Interactive Returns Calculator
+      </h2>
+      <p class="text-gray-600 text-sm sm:text-base">
+        Select a Post Office scheme and enter your investment amount to instantly estimate your maturity value, interest earned, or regular payout.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-3xl shadow-xl border border-gray-200 overflow-hidden max-w-5xl mx-auto">
+      <div class="grid lg:grid-cols-12">
+        <!-- Input Panel -->
+        <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 space-y-6">
+          <div>
+            <label for="calcScheme" class="block text-sm font-bold text-gray-800 mb-2">
+              1. Select Post Office Scheme
+            </label>
+            <select
+              id="calcScheme"
+              class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-surface font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-postRed focus:border-postRed transition"
+            >
+              <option value="RD">Recurring Deposit (RD) — 6.7% p.a. (5 Years)</option>
+              <option value="TD1">Time Deposit (TD 1 Year) — 6.9% p.a.</option>
+              <option value="TD2">Time Deposit (TD 2 Year) — 7.0% p.a.</option>
+              <option value="TD3">Time Deposit (TD 3 Year) — 7.1% p.a.</option>
+              <option value="TD5">Time Deposit (TD 5 Year) — 7.5% p.a. (80C)</option>
+              <option value="MIS">Monthly Income Scheme (MIS) — 7.4% p.a. (5 Years)</option>
+              <option value="SCSS">Senior Citizens Savings (SCSS) — 8.2% p.a. (5 Years)</option>
+              <option value="PPF">Public Provident Fund (PPF) — 7.1% p.a. (15 Years)</option>
+              <option value="SSA">Sukanya Samriddhi Account (SSA) — 8.2% p.a. (21 Yrs Mat.)</option>
+              <option value="NSC">National Savings Certificate (NSC) — 7.7% p.a. (5 Years)</option>
+              <option value="KVP">Kisan Vikas Patra (KVP) — 7.5% p.a. (Doubles in 115M)</option>
+            </select>
+            <p id="calcSchemeNote" class="text-xs text-gray-500 mt-2">
+              Monthly deposit compounded quarterly for 60 months (5 years).
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcAmount" id="calcAmountLabel" class="text-sm font-bold text-gray-800">
+                2. Monthly Deposit Amount (₹)
+              </label>
+              <span class="text-xs font-semibold text-postRed bg-postRed-light px-2.5 py-1 rounded-full" id="calcRateBadge">
+                Rate: 6.7% p.a.
+              </span>
+            </div>
+            <div class="relative">
+              <span class="absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 font-bold text-lg">₹</span>
+              <input
+                type="number"
+                id="calcAmount"
+                min="100"
+                step="100"
+                value="5000"
+                class="w-full pl-9 pr-4 py-3 rounded-xl border border-gray-300 text-lg font-bold text-gray-900 focus:outline-none focus:ring-2 focus:ring-postRed focus:border-postRed transition"
+              />
+            </div>
+            <input
+              type="range"
+              id="calcRange"
+              min="500"
+              max="100000"
+              step="500"
+              value="5000"
+              class="w-full mt-3 accent-postRed cursor-pointer"
+            />
+            <div class="flex justify-between text-xs text-gray-500 mt-1" id="calcRangeLabels">
+              <span>₹500</span>
+              <span>₹50,000</span>
+              <span>₹1,00,000</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-postGold-light border border-postGold/40 flex items-start gap-3">
+            <i data-lucide="info" class="w-5 h-5 text-postGold-dark shrink-0 mt-0.5"></i>
+            <p class="text-xs text-gray-700 leading-relaxed">
+              Calculations are indicative estimates based on Oct–Dec 2026 India Post rates. Actual maturity or payout amounts are subject to Department of Posts rounding rules and quarterly government rate reviews.
+            </p>
+          </div>
+        </div>
+
+        <!-- Output Panel -->
+        <div class="lg:col-span-5 bg-gradient-to-br from-postRed-deep to-postRed p-6 sm:p-8 lg:p-10 text-white flex flex-col justify-between">
+          <div>
+            <p class="text-postGold font-bold text-xs uppercase tracking-wider mb-1">Estimated Returns Summary</p>
+            <h3 id="resSchemeName" class="font-display font-bold text-xl mb-6">Recurring Deposit (RD)</h3>
+
+            <div class="space-y-4">
+              <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/15">
+                <p class="text-xs text-white/80 uppercase tracking-wider" id="resInvestedLabel">Total Invested Amount</p>
+                <p id="resInvested" class="font-display font-extrabold text-2xl mt-0.5">₹3,00,000</p>
+              </div>
+
+              <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/15">
+                <p class="text-xs text-white/80 uppercase tracking-wider" id="resInterestLabel">Total Interest Earned</p>
+                <p id="resInterest" class="font-display font-extrabold text-2xl text-postGold mt-0.5">₹56,829</p>
+              </div>
+
+              <div class="bg-white text-gray-900 rounded-xl p-5 shadow-lg">
+                <p class="text-xs font-bold text-postRed uppercase tracking-wider" id="resPrimaryLabel">Estimated Maturity Value</p>
+                <p id="resPrimaryValue" class="font-display font-extrabold text-3xl text-gray-900 mt-1">₹3,56,829</p>
+                <p id="resExtraNote" class="text-xs text-gray-600 mt-1.5 font-medium"></p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="mt-6 w-full py-3 rounded-xl bg-postGold text-gray-900 font-bold text-sm text-center hover:bg-amber-400 transition shadow-md inline-flex items-center justify-center gap-2">
+            Open This Account at Shirasgaon PO
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Documents Required (KYC Checklist) -->
+  <section id="documents" class="py-14 sm:py-20 bg-white border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-postRed font-bold text-xs sm:text-sm uppercase tracking-wider">Hassle-Free Account Opening</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-gray-900 mt-1 mb-2">
+          Documents Required (KYC Checklist)
+        </h2>
+        <p class="text-gray-600 text-sm sm:text-base">
+          Keep these simple documents ready when visiting Shirasgaon Post Office to open a new savings account quickly.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="rounded-2xl bg-surface p-6 border border-gray-200 hover:border-postGold transition">
+          <div class="w-12 h-12 rounded-xl bg-postRed-light text-postRed flex items-center justify-center mb-4">
+            <i data-lucide="id-card" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">1. Aadhaar Card & PAN Card</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Self-attested photocopy of <strong>Aadhaar Card</strong> (Identity & Address Proof) and <strong>PAN Card</strong>. Please bring originals for quick verification by the BPM.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="rounded-2xl bg-surface p-6 border border-gray-200 hover:border-postGold transition">
+          <div class="w-12 h-12 rounded-xl bg-postGold-light text-postGold-dark flex items-center justify-center mb-4">
+            <i data-lucide="image" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">2. Passport-Size Photos</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            <strong>2 recent passport-size photographs</strong> of the applicant (and guardian's photo if opening a minor account or Sukanya Samriddhi Account).
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="rounded-2xl bg-surface p-6 border border-gray-200 hover:border-postGold transition">
+          <div class="w-12 h-12 rounded-xl bg-postRed-light text-postRed flex items-center justify-center mb-4">
+            <i data-lucide="users" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">3. Nomination Details</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Full name, date of birth, and relationship of your <strong>nominee</strong> (plus birth certificate of the girl child if opening a Sukanya Samriddhi Account).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Contact Details Section (Branch Postmaster) -->
+  <section id="contact" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-postRed font-bold text-xs sm:text-sm uppercase tracking-wider">Personal Assistance</span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-gray-900 mt-1 mb-3">
+        Contact Branch Postmaster (BPM)
+      </h2>
+      <p class="text-gray-600 text-sm sm:text-base">
+        Have questions about interest rates, maturity, or opening a new account? Reach out directly or request a callback.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+      <!-- BPM Contact Card -->
+      <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 shadow-lg border-t-4 border-postRed flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-4 mb-6 pb-6 border-b border-gray-100">
+            <div class="w-16 h-16 rounded-2xl bg-postRed text-white flex items-center justify-center shrink-0 shadow-md">
+              <i data-lucide="user-circle-2" class="w-9 h-9 text-postGold"></i>
+            </div>
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-postGold-light text-postGold-dark text-xs font-bold mb-1">
+                Branch Postmaster (BPM)
+              </span>
+              <!-- BPM Name -->
+              <h3 class="font-display font-extrabold text-xl text-gray-900">
+                Pratik Lalaso Patil
+              </h3>
+              <p class="text-sm text-gray-600 font-medium">Shirasgaon Branch Post Office</p>
+            </div>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-postRed shrink-0">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="font-bold text-gray-900">Office Address</p>
+                <p class="text-gray-600">Shirasgaon Post Office, Shirasgaon, Taluka Kadegaon, District Sangli, Maharashtra - 415303</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-postRed shrink-0">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="font-bold text-gray-900">Mobile / WhatsApp</p>
+                <a href="tel:+917219077357" class="text-gray-700 font-semibold hover:text-postRed transition">+91 7219077357</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-postRed shrink-0">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="font-bold text-gray-900">Email Address</p>
+                <!-- EDIT YOUR EMAIL BELOW IF NEEDED -->
+                <p class="text-gray-700 font-medium">[bpm.shirasgaon@example.com]</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-postRed shrink-0">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="font-bold text-gray-900">Office Hours</p>
+                <p class="text-gray-600">Monday – Saturday: <strong>10:00 AM – 3:00 PM</strong></p>
+                <p class="text-xs text-gray-500">Closed on Sundays & Public Postal Holidays</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Action Buttons -->
+        <div class="grid grid-cols-2 gap-3 mt-8">
+          <a href="tel:+917219077357" class="py-3 px-4 rounded-xl bg-postRed text-white font-bold text-sm text-center hover:bg-postRed-dark transition inline-flex items-center justify-center gap-2 shadow-sm">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            Call BPM
+          </a>
+          <a href="https://wa.me/917219077357" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-emerald-600 text-white font-bold text-sm text-center hover:bg-emerald-700 transition inline-flex items-center justify-center gap-2 shadow-sm">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Callback / Inquiry Form -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-lg border border-gray-200">
+        <h3 class="font-display font-bold text-xl text-gray-900 mb-1">Request a Callback / Inquiry</h3>
+        <p class="text-sm text-gray-600 mb-6">Leave your details and preferred scheme, and our Branch Postmaster will get in touch with you.</p>
+
+        <form id="inquiryForm" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="inqName" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">Full Name *</label>
+              <input type="text" id="inqName" required placeholder="e.g., Ramesh Patil" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-surface text-sm focus:outline-none focus:ring-2 focus:ring-postRed focus:border-postRed transition" />
+            </div>
+            <div>
+              <label for="inqPhone" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">Mobile Number *</label>
+              <input type="tel" id="inqPhone" required placeholder="e.g., 98765 43210" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-surface text-sm focus:outline-none focus:ring-2 focus:ring-postRed focus:border-postRed transition" />
+            </div>
+          </div>
+
+          <div>
+            <label for="inqScheme" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">Scheme Interested In</label>
+            <select id="inqScheme" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-surface text-sm font-medium focus:outline-none focus:ring-2 focus:ring-postRed focus:border-postRed transition">
+              <option value="General Inquiry">General Savings Inquiry</option>
+              <option value="Post Office Savings Account (SB)">Post Office Savings Account (SB)</option>
+              <option value="Recurring Deposit (RD)">Recurring Deposit (RD)</option>
+              <option value="Time Deposit (TD / FD)">Time Deposit (TD / FD)</option>
+              <option value="Monthly Income Scheme (MIS)">Monthly Income Scheme (MIS)</option>
+              <option value="Senior Citizens Savings Scheme (SCSS)">Senior Citizens Savings Scheme (SCSS)</option>
+              <option value="Public Provident Fund (PPF)">Public Provident Fund (PPF)</option>
+              <option value="Sukanya Samriddhi Account (SSA)">Sukanya Samriddhi Account (SSA)</option>
+              <option value="National Savings Certificate (NSC)">National Savings Certificate (NSC)</option>
+              <option value="Kisan Vikas Patra (KVP)">Kisan Vikas Patra (KVP)</option>
+              <option value="Mahila Samman Savings Certificate (MSSC)">Mahila Samman Savings Certificate (MSSC)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="inqMessage" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">Your Message (Optional)</label>
+            <textarea id="inqMessage" rows="3" placeholder="Write your question or preferred time to call..." class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-surface text-sm focus:outline-none focus:ring-2 focus:ring-postRed focus:border-postRed transition"></textarea>
+          </div>
+
+          <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-postRed text-white font-bold text-sm hover:bg-postRed-dark shadow-md transition inline-flex items-center justify-center gap-2">
+            <i data-lucide="send" class="w-4 h-4"></i>
+            Submit Callback Request
+          </button>
+        </form>
+
+        <!-- Client-side Confirmation Message (hidden by default) -->
+        <div id="inquirySuccess" class="hidden mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-start gap-3">
+          <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+          <div>
+            <p class="font-bold text-sm">Thank you! Your inquiry has been noted.</p>
+            <p class="text-xs mt-0.5" id="inquirySuccessText">Our Branch Postmaster at Shirasgaon Post Office will contact you shortly during office hours (10:00 AM – 3:00 PM).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Footer -->
+  <footer class="bg-gray-900 text-gray-300 pt-10 pb-8 border-t-4 border-postGold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-gray-800">
+        <div>
+          <h3 class="font-display font-bold text-lg text-white">Shirasgaon Post Office</h3>
+          <p class="text-xs text-gray-400 mt-1">Shirasgaon, Taluka Kadegaon, District Sangli, Maharashtra - 415303</p>
+          <p class="text-xs text-gray-400 mt-0.5">BPM: Pratik Lalaso Patil • Mobile: <a href="tel:+917219077357" class="text-postGold hover:underline">+91 7219077357</a></p>
+        </div>
+        <div class="flex flex-wrap gap-4 text-xs font-semibold">
+          <a href="#schemes" class="hover:text-postGold transition">Schemes</a>
+          <a href="#compare" class="hover:text-postGold transition">Compare</a>
+          <a href="#calculator" class="hover:text-postGold transition">Calculator</a>
+          <a href="#documents" class="hover:text-postGold transition">KYC Docs</a>
+          <a href="#contact" class="hover:text-postGold transition">Contact BPM</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-gray-400 leading-relaxed">
+        <p class="max-w-3xl">
+          <strong>Disclaimer:</strong> This informational portal is maintained for the convenience of Shirasgaon residents by the Branch Postmaster (BPM). Interest rates displayed reflect the <strong>Oct–Dec 2026</strong> quarter and are subject to quarterly review and revision by the Ministry of Finance / Department of Posts, Government of India. Please verify final terms at the post office counter.
+        </p>
+        <p class="shrink-0 text-gray-500">© 2026 Shirasgaon Post Office</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript Logic -->
+  <script>
+    // Complete dataset for all major India Post Savings Schemes (Oct-Dec 2026)
+    const schemesData = [
+      {
+        id: 'SB',
+        name: 'Post Office Savings Account (SB)',
+        rate: '4.0% p.a.',
+        tenure: 'No fixed tenure',
+        payout: 'Simple Interest (Yearly)',
+        tax80c: 'No (Sec 80TTA up to ₹10k)',
+        bestFor: 'Regular banking & high liquidity',
+        highlight: 'Min ₹500 to open. Cheque/ATM facility & DBT eligible.',
+        categories: ['Monthly / Regular Income']
+      },
+      {
+        id: 'RD',
+        name: 'National Savings Recurring Deposit (RD)',
+        rate: '6.7% p.a.',
+        tenure: '5 Years (60 Months)',
+        payout: 'Quarterly Compounded',
+        tax80c: 'No',
+        bestFor: 'Disciplined monthly savers',
+        highlight: 'Start with ₹100/month. Ideal for building a corpus steadily.',
+        categories: ['Monthly / Regular Income']
+      },
+      {
+        id: 'TD',
+        name: 'National Savings Time Deposit (TD / FD)',
+        rate: '6.9% – 7.5% p.a.',
+        tenure: '1Y, 2Y, 3Y, or 5Y',
+        payout: 'Quarterly Comp., Paid Annually',
+        tax80c: 'Yes (5-Year TD only)',
+        bestFor: 'Safe lump-sum fixed returns',
+        highlight: '1Y: 6.9% | 2Y: 7.0% | 3Y: 7.1% | 5Y: 7.5%. Min ₹1,000, no max limit.',
+        categories: ['Fixed / Lump Sum', 'Tax-Saving']
+      },
+      {
+        id: 'MIS',
+        name: 'Post Office Monthly Income Scheme (MIS)',
+        rate: '7.4% p.a.',
+        tenure: '5 Years',
+        payout: 'Payable Monthly',
+        tax80c: 'No',
+        bestFor: 'Steady monthly household income',
+        highlight: 'Max ₹9 Lakh (single) / ₹15 Lakh (joint). Ideal for retirees & families.',
+        categories: ['Monthly / Regular Income', 'Fixed / Lump Sum']
+      },
+      {
+        id: 'SCSS',
+        name: 'Senior Citizens Savings Scheme (SCSS)',
+        rate: '8.2% p.a.',
+        tenure: '5 Years (Ext. by 3Y)',
+        payout: 'Quarterly Payout',
+        tax80c: 'Yes (up to ₹1.5 Lakh)',
+        bestFor: 'Senior citizens (60+ years)',
+        highlight: 'Highest rate for senior citizens. Max investment up to ₹30 Lakh.',
+        categories: ['Senior Citizens', 'Tax-Saving', 'Monthly / Regular Income']
+      },
+      {
+        id: 'PPF',
+        name: 'Public Provident Fund (PPF)',
+        rate: '7.1% p.a.',
+        tenure: '15 Years (Ext. by 5Y)',
+        payout: 'Yearly Compounded',
+        tax80c: 'Yes (EEE Tax-Free)',
+        bestFor: 'Long-term tax-free wealth building',
+        highlight: 'Interest and maturity are completely tax-free. Max ₹1.5L/year.',
+        categories: ['Tax-Saving']
+      },
+      {
+        id: 'SSA',
+        name: 'Sukanya Samriddhi Account (SSA)',
+        rate: '8.2% p.a.',
+        tenure: '21 Years (Deposit 15Y)',
+        payout: 'Yearly Compounded',
+        tax80c: 'Yes (EEE Tax-Free)',
+        bestFor: 'Girl child education & marriage',
+        highlight: 'For eligible girl child (<10 yrs). Highest tax-free interest rate.',
+        categories: ['Women & Girls', 'Tax-Saving']
+      },
+      {
+        id: 'NSC',
+        name: 'National Savings Certificate (NSC VIII Issue)',
+        rate: '7.7% p.a.',
+        tenure: '5 Years',
+        payout: 'Yearly Comp., Paid at Maturity',
+        tax80c: 'Yes (up to ₹1.5 Lakh)',
+        bestFor: 'Tax-saving fixed lump sum',
+        highlight: 'Min ₹1,000, no maximum limit. Reinvested interest also eligible for 80C.',
+        categories: ['Tax-Saving', 'Fixed / Lump Sum']
+      },
+      {
+        id: 'KVP',
+        name: 'Kisan Vikas Patra (KVP)',
+        rate: '7.5% p.a.',
+        tenure: '115 Months (9Y 7M)',
+        payout: 'Yearly Compounded',
+        tax80c: 'No',
+        bestFor: 'Doubling your lump-sum money',
+        highlight: 'Guaranteed to double your invested amount in 115 months.',
+        categories: ['Fixed / Lump Sum']
+      },
+      {
+        id: 'MSSC',
+        name: 'Mahila Samman Savings Certificate, 2023',
+        rate: '7.5% p.a.',
+        tenure: '2 Years',
+        payout: 'Quarterly Compounded',
+        tax80c: 'No',
+        bestFor: 'Short-term savings for women',
+        highlight: 'Dedicated scheme for women & girls with partial withdrawal facility.',
+        categories: ['Women & Girls', 'Fixed / Lump Sum']
+      }
+    ];
+
+    // Render Scheme Cards
+    const schemesGrid = document.getElementById('schemesGrid');
+    function renderCards(filter = 'All') {
+      const filtered = filter === 'All'
+        ? schemesData
+        : schemesData.filter(s => s.categories.includes(filter));
+
+      schemesGrid.innerHTML = filtered.map(s => `
+        <div class="scheme-card bg-white rounded-2xl p-6 border border-gray-200 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-postRed-light text-postRed font-extrabold text-sm whitespace-nowrap">
+                ${s.rate}
+              </span>
+              <span class="text-xs font-semibold text-gray-500 text-right">
+                ${s.tenure}
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-gray-900 leading-snug mb-2">
+              ${s.name}
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+              ${s.highlight}
+            </p>
+          </div>
+          <div class="pt-4 border-t border-gray-100 space-y-2 text-xs">
+            <div class="flex justify-between gap-2">
+              <span class="text-gray-500 font-medium">Payout / Comp.:</span>
+              <span class="text-gray-800 font-semibold text-right">${s.payout}</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-gray-500 font-medium">Tax Benefit:</span>
+              <span class="font-bold text-right ${s.tax80c.startsWith('Yes') ? 'text-emerald-700' : 'text-gray-600'}">${s.tax80c}</span>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              ${s.categories.map(cat => `<span class="px-2 py-0.5 rounded bg-surface text-gray-600 font-medium border border-gray-200">${cat}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Filter button click handling
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('active', 'bg-postRed', 'text-white', 'shadow-sm');
+          b.classList.add('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+        });
+        btn.classList.add('active', 'bg-postRed', 'text-white', 'shadow-sm');
+        btn.classList.remove('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+        renderCards(btn.dataset.filter);
+      });
+    });
+
+    // Render Comparison Table
+    const compareTableBody = document.getElementById('compareTableBody');
+    const noSearchResults = document.getElementById('noSearchResults');
+    function renderTable(query = '') {
+      const q = query.trim().toLowerCase();
+      const filtered = schemesData.filter(s =>
+        s.name.toLowerCase().includes(q) ||
+        s.rate.toLowerCase().includes(q) ||
+        s.tenure.toLowerCase().includes(q) ||
+        s.tax80c.toLowerCase().includes(q) ||
+        s.bestFor.toLowerCase().includes(q) ||
+        s.payout.toLowerCase().includes(q)
+      );
+
+      if (filtered.length === 0) {
+        compareTableBody.innerHTML = '';
+        noSearchResults.classList.remove('hidden');
+        return;
+      }
+      noSearchResults.classList.add('hidden');
+      compareTableBody.innerHTML = filtered.map((s, idx) => `
+        <tr class="${idx % 2 === 0 ? 'bg-white' : 'bg-surface/70'} hover:bg-postGold-light/40 transition">
+          <td class="py-3.5 px-5 font-bold text-gray-900">${s.name}</td>
+          <td class="py-3.5 px-4">
+            <span class="inline-block px-2.5 py-0.5 rounded-md bg-postRed-light text-postRed font-extrabold">${s.rate}</span>
+          </td>
+          <td class="py-3.5 px-4 text-gray-700 font-medium">${s.tenure}</td>
+          <td class="py-3.5 px-4 text-gray-700">${s.payout}</td>
+          <td class="py-3.5 px-4 font-semibold ${s.tax80c.startsWith('Yes') ? 'text-emerald-700' : 'text-gray-500'}">${s.tax80c}</td>
+          <td class="py-3.5 px-5 text-gray-700">${s.bestFor}</td>
+        </tr>
+      `).join('');
+    }
+
+    document.getElementById('compareSearch').addEventListener('input', (e) => {
+      renderTable(e.target.value);
+    });
+
+    // Interactive Calculator Logic
+    const calcScheme = document.getElementById('calcScheme');
+    const calcAmount = document.getElementById('calcAmount');
+    const calcRange = document.getElementById('calcRange');
+    const calcAmountLabel = document.getElementById('calcAmountLabel');
+    const calcRateBadge = document.getElementById('calcRateBadge');
+    const calcSchemeNote = document.getElementById('calcSchemeNote');
+    const calcRangeLabels = document.getElementById('calcRangeLabels');
+
+    const resSchemeName = document.getElementById('resSchemeName');
+    const resInvestedLabel = document.getElementById('resInvestedLabel');
+    const resInvested = document.getElementById('resInvested');
+    const resInterestLabel = document.getElementById('resInterestLabel');
+    const resInterest = document.getElementById('resInterest');
+    const resPrimaryLabel = document.getElementById('resPrimaryLabel');
+    const resPrimaryValue = document.getElementById('resPrimaryValue');
+    const resExtraNote = document.getElementById('resExtraNote');
+
+    const calcConfigs = {
+      RD: { name: 'Recurring Deposit (RD)', rate: 6.7, type: 'monthly', min: 100, max: 50000, step: 500, def: 5000, note: 'Monthly deposit compounded quarterly for 60 months (5 years).' },
+      TD1: { name: 'Time Deposit (TD - 1 Year)', rate: 6.9, type: 'lump', years: 1, min: 1000, max: 500000, step: 1000, def: 50000, note: 'Quarterly compounded, paid annually for 1 year.' },
+      TD2: { name: 'Time Deposit (TD - 2 Year)', rate: 7.0, type: 'lump', years: 2, min: 1000, max: 500000, step: 1000, def: 50000, note: 'Quarterly compounded, paid annually for 2 years.' },
+      TD3: { name: 'Time Deposit (TD - 3 Year)', rate: 7.1, type: 'lump', years: 3, min: 1000, max: 500000, step: 1000, def: 50000, note: 'Quarterly compounded, paid annually for 3 years.' },
+      TD5: { name: 'Time Deposit (TD - 5 Year)', rate: 7.5, type: 'lump', years: 5, min: 1000, max: 1000000, step: 1000, def: 100000, note: 'Quarterly compounded, paid annually. Qualifies for Sec 80C.' },
+      MIS: { name: 'Monthly Income Scheme (MIS)', rate: 7.4, type: 'mis', min: 1000, max: 900000, step: 1000, def: 100000, note: 'Lump sum deposit (max ₹9L single / ₹15L joint). Interest paid monthly.' },
+      SCSS: { name: 'Senior Citizens Savings (SCSS)', rate: 8.2, type: 'scss', min: 1000, max: 3000000, step: 5000, def: 500000, note: 'Lump sum for 5 years (max ₹30L). Interest paid quarterly.' },
+      PPF: { name: 'Public Provident Fund (PPF)', rate: 7.1, type: 'yearly', years: 15, min: 500, max: 150000, step: 500, def: 50000, note: 'Annual deposit compounded yearly for 15 years (EEE Tax-Free).' },
+      SSA: { name: 'Sukanya Samriddhi Account (SSA)', rate: 8.2, type: 'ssa', min: 250, max: 150000, step: 500, def: 50000, note: 'Deposit for 15 years, matures in 21 years (Tax-Free).' },
+      NSC: { name: 'National Savings Certificate (NSC)', rate: 7.7, type: 'nsc', years: 5, min: 1000, max: 1000000, step: 1000, def: 100000, note: 'Lump sum compounded yearly, payable at maturity after 5 years.' },
+      KVP: { name: 'Kisan Vikas Patra (KVP)', rate: 7.5, type: 'kvp', min: 1000, max: 1000000, step: 1000, def: 100000, note: 'Doubles your invested amount in 115 months (9 years & 7 months).' }
+    };
+
+    const fmtINR = (num) => '₹' + Math.round(num).toLocaleString('en-IN');
+
+    function updateCalculatorConfig() {
+      const cfg = calcConfigs[calcScheme.value];
+      calcRateBadge.textContent = `Rate: ${cfg.rate}% p.a.`;
+      calcSchemeNote.textContent = cfg.note;
+
+      calcRange.min = cfg.min;
+      calcRange.max = cfg.max;
+      calcRange.step = cfg.step;
+      calcAmount.min = cfg.min;
+      calcAmount.value = cfg.def;
+      calcRange.value = cfg.def;
+
+      calcRangeLabels.innerHTML = `
+        <span>${fmtINR(cfg.min)}</span>
+        <span>${fmtINR((cfg.min + cfg.max) / 2)}</span>
+        <span>${fmtINR(cfg.max)}</span>
+      `;
+
+      if (cfg.type === 'monthly') calcAmountLabel.textContent = '2. Monthly Deposit Amount (₹)';
+      else if (cfg.type === 'yearly' || cfg.type === 'ssa') calcAmountLabel.textContent = '2. Yearly Deposit Amount (₹)';
+      else calcAmountLabel.textContent = '2. Lump-Sum Investment Amount (₹)';
+
+      calculateReturns();
+    }
+
+    function calculateReturns() {
+      const key = calcScheme.value;
+      const cfg = calcConfigs[key];
+      const P = Math.max(0, Number(calcAmount.value) || 0);
+      const r = cfg.rate / 100;
+
+      resSchemeName.textContent = cfg.name;
+      resExtraNote.textContent = '';
+
+      if (cfg.type === 'monthly') {
+        // Post Office RD: monthly deposit compounded quarterly for 60 months
+        const months = 60;
+        const invested = P * months;
+        const i = r / 4; // quarterly rate
+        let maturity = 0;
+        for (let m = 1; m <= months; m++) {
+          const quartersLeft = (months - m + 1) / 3;
+          maturity += P * Math.pow(1 + i, quartersLeft);
+        }
+        const interest = maturity - invested;
+        resInvestedLabel.textContent = 'Total Invested (60 Months)';
+        resInvested.textContent = fmtINR(invested);
+        resInterestLabel.textContent = 'Total Interest Earned';
+        resInterest.textContent = fmtINR(interest);
+        resPrimaryLabel.textContent = 'Estimated Maturity Value';
+        resPrimaryValue.textContent = fmtINR(maturity);
+      } else if (cfg.type === 'mis') {
+        const monthlyPayout = (P * r) / 12;
+        const totalInterest = monthlyPayout * 60;
+        resInvestedLabel.textContent = 'Lump-Sum Deposit';
+        resInvested.textContent = fmtINR(P);
+        resInterestLabel.textContent = 'Total 5-Year Interest';
+        resInterest.textContent = fmtINR(totalInterest);
+        resPrimaryLabel.textContent = 'Estimated Monthly Payout';
+        resPrimaryValue.textContent = fmtINR(monthlyPayout) + ' / mo';
+        resExtraNote.textContent = `Principal of ${fmtINR(P)} is returned safely after 5 years.`;
+      } else if (cfg.type === 'scss') {
+        const quarterlyPayout = (P * r) / 4;
+        const totalInterest = quarterlyPayout * 20;
+        resInvestedLabel.textContent = 'Lump-Sum Deposit';
+        resInvested.textContent = fmtINR(P);
+        resInterestLabel.textContent = 'Total 5-Year Interest';
+        resInterest.textContent = fmtINR(totalInterest);
+        resPrimaryLabel.textContent = 'Estimated Quarterly Payout';
+        resPrimaryValue.textContent = fmtINR(quarterlyPayout) + ' / qtr';
+        resExtraNote.textContent = `Principal of ${fmtINR(P)} is returned after 5 years.`;
+      } else if (cfg.type === 'lump') {
+        // TD pays interest annually (calculated using quarterly compounding)
+        const annualInterest = P * (Math.pow(1 + r / 4, 4) - 1);
+        const totalInterest = annualInterest * cfg.years;
+        resInvestedLabel.textContent = 'Lump-Sum Deposit';
+        resInvested.textContent = fmtINR(P);
+        resInterestLabel.textContent = `Total Interest (${cfg.years} Yrs)`;
+        resInterest.textContent = fmtINR(totalInterest);
+        resPrimaryLabel.textContent = 'Total Value (Principal + Interest)';
+        resPrimaryValue.textContent = fmtINR(P + totalInterest);
+        resExtraNote.textContent = `Annual Interest Payout: approx. ${fmtINR(annualInterest)} / year.`;
+      } else if (cfg.type === 'nsc') {
+        const maturity = P * Math.pow(1 + r, cfg.years);
+        resInvestedLabel.textContent = 'Lump-Sum Deposit';
+        resInvested.textContent = fmtINR(P);
+        resInterestLabel.textContent = 'Total Interest (5 Years)';
+        resInterest.textContent = fmtINR(maturity - P);
+        resPrimaryLabel.textContent = 'Estimated Maturity Value';
+        resPrimaryValue.textContent = fmtINR(maturity);
+      } else if (cfg.type === 'kvp') {
+        const maturity = P * 2;
+        resInvestedLabel.textContent = 'Lump-Sum Deposit';
+        resInvested.textContent = fmtINR(P);
+        resInterestLabel.textContent = 'Interest Earned (Doubled)';
+        resInterest.textContent = fmtINR(P);
+        resPrimaryLabel.textContent = 'Maturity Value (115 Months)';
+        resPrimaryValue.textContent = fmtINR(maturity);
+        resExtraNote.textContent = 'Doubles in 9 years and 7 months.';
+      } else if (cfg.type === 'yearly') {
+        // PPF 15 years
+        let balance = 0;
+        for (let y = 0; y < cfg.years; y++) {
+          balance = (balance + P) * (1 + r);
+        }
+        const invested = P * cfg.years;
+        resInvestedLabel.textContent = 'Total Invested (15 Years)';
+        resInvested.textContent = fmtINR(invested);
+        resInterestLabel.textContent = 'Tax-Free Interest Earned';
+        resInterest.textContent = fmtINR(balance - invested);
+        resPrimaryLabel.textContent = 'Estimated Maturity Value';
+        resPrimaryValue.textContent = fmtINR(balance);
+      } else if (cfg.type === 'ssa') {
+        // SSA: deposit 15 yrs, matures at 21 yrs
+        let balance = 0;
+        for (let y = 0; y < 15; y++) {
+          balance = (balance + P) * (1 + r);
+        }
+        for (let y = 15; y < 21; y++) {
+          balance = balance * (1 + r);
+        }
+        const invested = P * 15;
+        resInvestedLabel.textContent = 'Total Invested (15 Years)';
+        resInvested.textContent = fmtINR(invested);
+        resInterestLabel.textContent = 'Tax-Free Interest Earned';
+        resInterest.textContent = fmtINR(balance - invested);
+        resPrimaryLabel.textContent = 'Maturity Value (Year 21)';
+        resPrimaryValue.textContent = fmtINR(balance);
+      }
+    }
+
+    calcScheme.addEventListener('change', updateCalculatorConfig);
+    calcAmount.addEventListener('input', () => {
+      calcRange.value = Math.min(calcRange.max, Math.max(calcRange.min, calcAmount.value));
+      calculateReturns();
+    });
+    calcRange.addEventListener('input', () => {
+      calcAmount.value = calcRange.value;
+      calculateReturns();
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // PLI / RPLI Insurance Tab Toggle
+    document.querySelectorAll('.ins-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.ins-tab-btn').forEach(b => {
+          b.classList.remove('bg-postRed', 'text-white', 'shadow');
+          b.classList.add('text-gray-700');
+        });
+        btn.classList.add('bg-postRed', 'text-white', 'shadow');
+        btn.classList.remove('text-gray-700');
+
+        const target = btn.dataset.insTab;
+        document.querySelectorAll('.ins-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById(`panel-${target}`).classList.remove('hidden');
+      });
+    });
+
+    // Callback / Inquiry Form Submission (Client-side confirmation)
+    const inquiryForm = document.getElementById('inquiryForm');
+    const inquirySuccess = document.getElementById('inquirySuccess');
+    const inquirySuccessText = document.getElementById('inquirySuccessText');
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('inqName').value.trim();
+      const scheme = document.getElementById('inqScheme').value;
+      inquirySuccessText.textContent = `Thank you, ${name}. Your inquiry regarding "${scheme}" has been noted. Our Branch Postmaster at Shirasgaon Post Office will reach out shortly during office hours (10:00 AM – 3:00 PM).`;
+      inquirySuccess.classList.remove('hidden');
+      inquiryForm.reset();
+    });
+
+    // Initialize Page
+    renderCards('All');
+    renderTable('');
+    updateCalculatorConfig();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
